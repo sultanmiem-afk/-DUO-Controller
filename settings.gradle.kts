@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "gkme"
+rootProject.name = "duo-controller"
 include(":android")
