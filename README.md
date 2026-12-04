@@ -27,6 +27,8 @@ DUO Controller is an Android-to-Android gamepad project. It focuses on using one
 
 ## DUO Controller project scope
 
+Build validation is run by GitHub Actions on pushes to `duo-controller-dev`; the debug APK and test reports are uploaded as workflow artifacts.
+
 - Primary use: gamepad controls for Android games and emulators such as PPSSPP.
 - Bluetooth path: direct Bluetooth HID gamepad mode.
 - Fresh installs default to Bluetooth HID with the Android gamepad-only target profile.
