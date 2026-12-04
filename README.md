@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="android/src/main/res/mipmap/icon.png" alt="GKME" width="128"/>
+  <img src="android/src/main/res/mipmap/icon.png" alt="DUO Controller" width="128"/>
 </p>
 
-<h1 align="center">GKME</h1>
+<h1 align="center">DUO Controller</h1>
 
 <p align="center">
-  <strong>G</strong>amepad <strong>K</strong>eyboard <strong>M</strong>ouse <strong>E</strong>mulator<br/>
-  also. <strong>G</strong>eneral <strong>K</strong>ey <strong>M</strong>apping <strong>E</strong>ngine
+  <strong>Dual-phone Android gamepad</strong><br/>
+  Bluetooth HID · Wi-Fi LAN
 </p>
 
 <p align="center">
