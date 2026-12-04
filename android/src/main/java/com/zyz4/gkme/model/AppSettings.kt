@@ -255,7 +255,7 @@ enum class SettingsButtonAction(
 }
 
 data class AppSettings(
-    val connectionMode: ConnectionMode = ConnectionMode.WIFI,
+    val connectionMode: ConnectionMode = ConnectionMode.BLUETOOTH,
     /** WiFi 模式下的角色（控制端 / 被控端）。 */
     val controlType: ControlType = ControlType.CONTROLLER,
     val targetPlatform: TargetPlatform = TargetPlatform.WINDOWS,
@@ -264,7 +264,7 @@ data class AppSettings(
     val displayMode: DisplayMode = DisplayMode.XBOX,
     val pollingRate: Int = 120,
     val wifiServerIp: String = "",
-    val deviceName: String = "GKME",
+    val deviceName: String = "DUO Controller",
     val currentPresetName: String = "完整控制器",
     val isEditMode: Boolean = false,
     val vibrationPressType: VibrationType = VibrationType.VIEW,
