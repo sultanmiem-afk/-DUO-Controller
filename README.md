@@ -29,6 +29,7 @@ DUO Controller is an Android-to-Android gamepad project. It focuses on using one
 
 - Primary use: gamepad controls for Android games and emulators such as PPSSPP.
 - Bluetooth path: direct Bluetooth HID gamepad mode.
+- Fresh installs default to Bluetooth HID with the Android gamepad-only target profile.
 - Wi-Fi path: LAN input transport; the receiving phone's virtual gamepad path requires Shizuku support.
 - Keyboard/mouse, PC and advanced GKME features are upstream capabilities and are not part of the initial DUO user experience.
 - This repository is a GPL-3.0 fork of [4zyz4/GKME](https://github.com/4zyz4/GKME). Upstream attribution and license notices are retained.
