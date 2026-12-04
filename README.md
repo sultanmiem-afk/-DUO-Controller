@@ -19,11 +19,19 @@
   <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-Turn your Android phone into a virtual gamepad — or a virtual keyboard and mouse! Supports WiFi LAN, direct USB, and direct Bluetooth connections.
+DUO Controller is an Android-to-Android gamepad project. It focuses on using one phone as a controller and another Android phone as the gaming device, with Bluetooth HID and Wi-Fi LAN connection paths inherited from GKME.
 
 - 💬 QQ group: **639317971**
 - 🌐 Official website: [gkme.databk.top](https://gkme.databk.top)
 - 📖 Internal developer architecture docs are in [`docs/`](docs/README.md) (protocol, transport, input, UI, haptics, controlled side, native, etc.)
+
+## DUO Controller project scope
+
+- Primary use: gamepad controls for Android games and emulators such as PPSSPP.
+- Bluetooth path: direct Bluetooth HID gamepad mode.
+- Wi-Fi path: LAN input transport; the receiving phone's virtual gamepad path requires Shizuku support.
+- Keyboard/mouse, PC and advanced GKME features are upstream capabilities and are not part of the initial DUO user experience.
+- This repository is a GPL-3.0 fork of [4zyz4/GKME](https://github.com/4zyz4/GKME). Upstream attribution and license notices are retained.
 
 ## Table of Contents
 
