@@ -258,7 +258,7 @@ data class AppSettings(
     val connectionMode: ConnectionMode = ConnectionMode.BLUETOOTH,
     /** WiFi 模式下的角色（控制端 / 被控端）。 */
     val controlType: ControlType = ControlType.CONTROLLER,
-    val targetPlatform: TargetPlatform = TargetPlatform.WINDOWS,
+    val targetPlatform: TargetPlatform = TargetPlatform.ANDROID_GAMEPAD_ONLY,
     /** Shizuku 模拟的手柄类型（仅影响本机模式与被控端模式）。 */
     val virtualGamepadType: VirtualGamepadType = VirtualGamepadType.XBOX_ONE_S,
     val displayMode: DisplayMode = DisplayMode.XBOX,
