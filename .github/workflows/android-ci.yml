@@ -2,7 +2,7 @@ name: Android CI
 
 on:
   push:
-    branches: [master]
+    branches: [master, duo-controller-dev]
     tags: ["v*"]
   pull_request:
     branches: [master]
@@ -64,7 +64,7 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: gkme-debug-apk
+          name: duo-controller-debug-apk
           path: android/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 14
@@ -73,7 +73,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: gkme-test-reports
+          name: duo-controller-test-reports
           path: |
             android/build/reports/tests/testDebugUnitTest/**
             android/build/test-results/testDebugUnitTest/**
@@ -125,7 +125,7 @@ jobs:
       - name: Upload unsigned release APK
         uses: actions/upload-artifact@v4
         with:
-          name: gkme-release-unsigned-apk
+          name: duo-controller-release-unsigned-apk
           path: |
             android/build/outputs/apk/release/*.apk
             android/build/outputs/mapping/release/mapping.txt
